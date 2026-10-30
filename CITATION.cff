@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the accompanying publication (preferred-citation below).
+type: software
+title: Self-Invertible 2D Log-Gabor Wavelets
+authors:
+- family-names: Fischer
+  given-names: Sylvain
+- family-names: Šroubek
+  given-names: Filip
+- family-names: Perrinet
+  given-names: Laurent U
+  orcid: https://orcid.org/0000-0002-9536-010X
+- family-names: Redondo
+  given-names: Rafael
+- family-names: Cristóbal
+  given-names: Gabriel
+repository-code: https://github.com/bicv/LogGabor
+url: https://laurentperrinet.github.io/publication/fischer-07-cv/
+license: MIT
+keywords:
+- log-gabor
+- primary-visual-cortex
+- sparse-coding
+- visual-illusions
+preferred-citation:
+  type: article
+  title: Self-Invertible 2D Log-Gabor Wavelets
+  authors:
+  - family-names: Fischer
+    given-names: Sylvain
+  - family-names: Šroubek
+    given-names: Filip
+  - family-names: Perrinet
+    given-names: Laurent U
+    orcid: https://orcid.org/0000-0002-9536-010X
+  - family-names: Redondo
+    given-names: Rafael
+  - family-names: Cristóbal
+    given-names: Gabriel
+  journal: International Journal of Computer Vision
+  volume: 75
+  issue: 2
+  start: '231'
+  end: '246'
+  publisher:
+    name: Kluwer Academic Publishers
+  doi: 10.1007/s11263-006-0026-8
+  year: 2007
+  url: https://laurentperrinet.github.io/publication/fischer-07-cv/
